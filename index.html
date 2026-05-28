@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Cyber-Scrap Idle</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <!-- TOP 30%: The Combat Zone [2] -->
+      <section id="combat-zone" class="top-zone">
+        <div id="hero-container">
+          <h2 id="hero-name-label">HERO</h2>
+          <div id="hero-hp-bar" class="hp-bar-outer">
+            <div id="hero-hp-inner" class="hp-bar-inner"></div>
+          </div>
+        </div>
+
+        <!-- Absolute-positioned layer for floating damage text [2] -->
+        <div id="damage-text-layer"></div>
+
+        <div id="enemy-container">
+          <h2 id="enemy-name-label">DRONE</h2>
+          <!-- CSS-Based Enemy Sprite Wrapper [1] -->
+          <div id="enemy-visual">
+            <div class="drone-wing wing-left"></div>
+            <div class="drone-body">
+              <div class="drone-eye"></div>
+            </div>
+            <div class="drone-wing wing-right"></div>
+          </div>
+          <div id="enemy-hp-bar" class="hp-bar-outer">
+            <div id="enemy-hp-inner" class="hp-bar-inner"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MIDDLE 20%: The Log & Stage Progress [2] -->
+      <section id="log-zone" class="middle-zone">
+        <div id="stage-display">STAGE 1-1</div>
+        <div id="combat-log"></div>
+      </section>
+
+      <!-- BOTTOM 50%: The Upgrade Deck [2] -->
+      <section id="upgrade-deck" class="bottom-zone">
+        <div id="stats-display">
+          <p>GOLD: <span id="gold-display">0</span></p>
+          <p>KILLS: <span id="kills-display">0</span></p>
+        </div>
+
+        <div class="upgrade-controls">
+          <button id="upgrade-atk-btn" class="upgrade-btn">
+            <span class="btn-label">UPGRADE ATTACK</span>
+          </button>
+
+          <button id="upgrade-hp-btn" class="upgrade-btn">
+            <span class="btn-label">UPGRADE MAX HP</span>
+          </button>
+
+          <button id="upgrade-regen-btn" class="upgrade-btn">
+            <span class="btn-label">UPGRADE REGEN</span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
